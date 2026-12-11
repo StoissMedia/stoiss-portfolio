@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://i.ytimg.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=60">
+  <link rel="stylesheet" href="styles.css?v=61">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -221,7 +221,7 @@
         <p role="listitem"><span aria-hidden="true">3</span>I take it from there.</p>
       </div>
       <p class="start-note">No meeting needed. Prefer to talk first? A quick 15-minute intro call is always an option.</p>
-      <a class="mail" href="mailto:stoissbusiness@pm.me">stoissbusiness@pm.me</a>
+      <a class="mail" href="mailto:stoissmedia@pm.me">stoissmedia@pm.me</a>
       <div class="hire">
         <span class="label">Or hire me on</span>
         <a href="https://www.upwork.com/freelancers/~019af99ab41f622425" target="_blank" rel="noopener">Upwork</a>
@@ -231,7 +231,7 @@
       </div>
     </div>
 
-    <form class="form" id="inquiry" action="mailto:stoissbusiness@pm.me" method="post" enctype="text/plain">
+    <form class="form" id="inquiry" action="mailto:stoissmedia@pm.me" method="post" enctype="text/plain">
       <div class="row">
         <label>Name<input name="name" required autocomplete="name"></label>
         <label>Email<input name="email" type="email" required autocomplete="email"></label>
@@ -328,8 +328,8 @@
       if (d.get('website')) return;
       var body = 'Name: ' + d.get('name') + '\nEmail: ' + d.get('email') + '\nService: ' + d.get('service') +
         '\nBudget: ' + (d.get('budget') || 'Not sure') + '\nDeadline: ' + (d.get('deadline') || '-') + '\n\n' + d.get('message');
-      location.href = 'mailto:stoissbusiness@pm.me?subject=' + encodeURIComponent('Project inquiry: ' + d.get('service')) + '&body=' + encodeURIComponent(body);
-      note.textContent = 'Your email app should open with everything filled in. If nothing happens, email stoissbusiness@pm.me directly.';
+      location.href = 'mailto:stoissmedia@pm.me?subject=' + encodeURIComponent('Project inquiry: ' + d.get('service')) + '&body=' + encodeURIComponent(body);
+      note.textContent = 'Your email app should open with everything filled in. If nothing happens, email stoissmedia@pm.me directly.';
     });
   })();
 

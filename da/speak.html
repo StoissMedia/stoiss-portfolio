@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://i.ytimg.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css?v=60">
+  <link rel="stylesheet" href="../styles.css?v=61">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -185,7 +185,7 @@
         <p role="listitem"><span aria-hidden="true">3</span>Jeg tager den derfra.</p>
       </div>
       <p class="start-note">Intet møde nødvendigt. Vil du hellere snakke først? Et kort intro-opkald på 15 minutter er altid en mulighed.</p>
-      <a class="mail" href="mailto:stoissbusiness@pm.me">stoissbusiness@pm.me</a>
+      <a class="mail" href="mailto:stoissmedia@pm.me">stoissmedia@pm.me</a>
       <div class="hire">
         <span class="label">Eller hyr mig på</span>
         <a href="https://www.upwork.com/freelancers/~019af99ab41f622425" target="_blank" rel="noopener">Upwork</a>
@@ -195,7 +195,7 @@
       </div>
     </div>
 
-    <form class="form" id="inquiry" action="mailto:stoissbusiness@pm.me" method="post" enctype="text/plain">
+    <form class="form" id="inquiry" action="mailto:stoissmedia@pm.me" method="post" enctype="text/plain">
       <div class="row">
         <label>Navn<input name="name" required autocomplete="name"></label>
         <label>E-mail<input name="email" type="email" required autocomplete="email"></label>
@@ -292,8 +292,8 @@
       if (d.get('website')) return;
       var body = 'Navn: ' + d.get('name') + '\nE-mail: ' + d.get('email') + '\nYdelse: ' + d.get('service') +
         '\nBudget: ' + (d.get('budget') || 'Ved ikke') + '\nDeadline: ' + (d.get('deadline') || '-') + '\n\n' + d.get('message');
-      location.href = 'mailto:stoissbusiness@pm.me?subject=' + encodeURIComponent('Forespørgsel: ' + d.get('service')) + '&body=' + encodeURIComponent(body);
-      note.textContent = 'Dit mailprogram burde åbne med alt udfyldt. Sker der ikke noget, så skriv direkte til stoissbusiness@pm.me.';
+      location.href = 'mailto:stoissmedia@pm.me?subject=' + encodeURIComponent('Forespørgsel: ' + d.get('service')) + '&body=' + encodeURIComponent(body);
+      note.textContent = 'Dit mailprogram burde åbne med alt udfyldt. Sker der ikke noget, så skriv direkte til stoissmedia@pm.me.';
     });
   })();
 
